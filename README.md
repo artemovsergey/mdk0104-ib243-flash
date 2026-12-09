@@ -5,7 +5,6 @@
 - [Сайт курса](https://artemovsergey.github.io/mdk0104-ib243-flash/)
 - [Лекции](https://artemovsergey.github.io/mdk0104-ib243-flash/#lectures)
 - [Практики](https://artemovsergey.github.io/mdk0104-ib243-flash/#practices)
-- [Инструменты, которыми сделан курс](https://artemovsergey.github.io/mdk0104-ib243-flash/tools.html)
 - [Интерактив: HTTP-запрос вживую](https://artemovsergey.github.io/mdk0104-ib243-flash/interactive/request.html)
 
 ## Тестирование
