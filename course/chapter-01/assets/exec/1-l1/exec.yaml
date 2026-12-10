@@ -1,0 +1,11 @@
+workdir: .
+setup:
+  - dotnet build samples/hello -c Release -v q
+  - dotnet build samples/types -c Release -v q
+  - dotnet build samples/overflow -c Release -v q
+  - dotnet build samples/money -c Release -v q
+  - dotnet build samples/conversions -c Release -v q
+  - dotnet build samples/strings -c Release -v q
+  - dotnet build samples/references -c Release -v q
+  - dotnet build samples/nullable -c Release -v q
+  - dotnet build samples/parse -c Release -v q

@@ -23,7 +23,7 @@ sources:
   url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/integral-numeric-types"
   status: official
   provenance: internet
-  checked: "2026-12-08"
+  checked: "2026-12-10"
   used_in:
   - course/chapter-01/lecture-01.md
 - key: csharp-numeric-conversions
@@ -40,7 +40,7 @@ sources:
   url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/nullable-value-types"
   status: official
   provenance: internet
-  checked: "2026-12-08"
+  checked: "2026-12-10"
   used_in:
   - course/chapter-01/lecture-01.md
 - key: csharp-strings
@@ -65,7 +65,7 @@ sources:
   url: "https://learn.microsoft.com/dotnet/csharp/language-reference/builtin-types/floating-point-numeric-types"
   status: official
   provenance: internet
-  checked: "2026-12-08"
+  checked: "2026-12-10"
   used_in:
   - course/chapter-01/practice-01.md
   - course/chapter-01/lecture-01.md
