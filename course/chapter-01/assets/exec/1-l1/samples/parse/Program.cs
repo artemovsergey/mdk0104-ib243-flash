@@ -8,10 +8,10 @@ bool ok = int.TryParse("сорок", out int value);
 Console.WriteLine($"{ok} {value}");
 
 double dot = double.Parse("3.14", CultureInfo.InvariantCulture);
-Console.WriteLine(dot);
+Console.WriteLine(dot.ToString(CultureInfo.InvariantCulture));
 
 double comma = double.Parse("3,14", CultureInfo.GetCultureInfo("ru-RU"));
-Console.WriteLine(comma);
+Console.WriteLine(comma.ToString(CultureInfo.GetCultureInfo("ru-RU")));
 
 try
 {

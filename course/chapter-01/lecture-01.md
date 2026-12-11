@@ -167,9 +167,10 @@ or pass the path to the project using --project.
 Угловые скобки здесь заменяют путь, который утилита подставляет сама.
 
 Сообщение подсказывает два выхода: перейти в каталог проекта или указать
-путь через `--project`. Вторая ошибка встречается на машине без SDK: там
-команда `dotnet` не найдена вовсе, хотя сама программа запустилась бы,
-будь у неё runtime и apphost.
+путь через `--project`. Вторая ошибка встречается на машине, где установлен runtime, но нет SDK:
+команда `dotnet` есть, однако `dotnet run` сообщает, что SDK не найден.
+Готовая сборка при этом запускается через apphost или `dotnet Sample.dll`.
+Команды `dotnet` нет только там, где .NET не установлен вообще.
 
 ### 1.6. Проверьте себя
 
@@ -644,10 +645,10 @@ bool ok = int.TryParse("сорок", out int value);
 Console.WriteLine($"{ok} {value}");
 
 double dot = double.Parse("3.14", CultureInfo.InvariantCulture);
-Console.WriteLine(dot);
+Console.WriteLine(dot.ToString(CultureInfo.InvariantCulture));
 
 double comma = double.Parse("3,14", CultureInfo.GetCultureInfo("ru-RU"));
-Console.WriteLine(comma);
+Console.WriteLine(comma.ToString(CultureInfo.GetCultureInfo("ru-RU")));
 
 try
 {
@@ -665,14 +666,15 @@ $ dotnet run --project samples/parse -c Release --no-build
 43
 False 0
 3.14
-3.14
+3,14
 FormatException: разделитель не тот
 ```
 
 `int.Parse("42")` и `Convert.ToInt32("42")` дают одно и то же: `Convert`
 внутри вызывает `Parse`. `TryParse` на слове «сорок» возвращает `False`
 и оставляет в `value` ноль. Числа с точкой и запятой читаются, когда
-культура соответствует разделителю. Попытка прочитать `3,14` как
+культура соответствует разделителю; вывод тоже печатается в явной культуре,
+поэтому `3.14` и `3,14` не зависят от настроек машины. Попытка прочитать `3,14` как
 `double` в инвариантной культуре с `NumberStyles.Float` заканчивается
 `FormatException`, потому что там допустима только точка.
 
